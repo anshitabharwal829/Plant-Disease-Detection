@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.keras
+trained_plant_disease_model.json
+training_hist.json
+Dataset1/
+data/

@@ -1,0 +1,7 @@
+-r requirements.txt
+pytest
+# For the notebooks
+matplotlib
+seaborn
+scikit-learn
+opencv-python-headless
